@@ -4,7 +4,7 @@
   "description": "Find imports that only work on a case-insensitive filesystem, before your Linux CI finds them.",
   "bin": { "casefail": "bin/casefail.js" },
   "main": "bin/casefail.js",
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test" },
   "files": ["bin/"],
   "engines": { "node": ">=18" },
   "keywords": ["case-sensitivity", "imports", "ci", "linux", "macos", "eslint", "lint"],
